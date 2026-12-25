@@ -10,7 +10,8 @@
         },
         "category": "Noise",
         "icon": "https://img.icons8.com/color/96/audio-wave.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/white_noise.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/white_noise.ogg",
+        "scene": "noise"
     },
     {
         "id": "50",
@@ -23,7 +24,8 @@
         },
         "category": "Noise",
         "icon": "https://img.icons8.com/color/96/audio-wave.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/pink_noise.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/pink_noise.ogg",
+        "scene": "noise"
     },
     {
         "id": "51",
@@ -36,7 +38,8 @@
         },
         "category": "Noise",
         "icon": "https://img.icons8.com/color/96/audio-wave.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/brown_noise.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/brown_noise.ogg",
+        "scene": "noise"
     },
     {
         "id": "3",
@@ -50,7 +53,8 @@
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/pregnant.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/womb_healing.mp3",
-        "gain": 0.43
+        "gain": 0.43,
+        "scene": "music"
     },
     {
         "id": "4",
@@ -64,7 +68,8 @@
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/night.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/ethereal_ambient.mp3",
-        "gain": 0.39
+        "gain": 0.39,
+        "scene": "music"
     },
     {
         "id": "5",
@@ -78,7 +83,8 @@
         "category": "Ev",
         "icon": "https://img.icons8.com/color/96/hair-dryer.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/hair_dryer.mp3",
-        "gain": 0.82
+        "gain": 0.82,
+        "scene": "home"
     },
     {
         "id": "6",
@@ -92,7 +98,8 @@
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/music-record.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/lullaby_1.mp3",
-        "gain": 0.31
+        "gain": 0.31,
+        "scene": "music"
     },
     {
         "id": "7",
@@ -105,7 +112,8 @@
         },
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/lips.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/shushing.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/shushing.mp3",
+        "scene": "pulse"
     },
     {
         "id": "8",
@@ -119,7 +127,8 @@
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/music-record.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/lullaby_2.mp3",
-        "gain": 0.55
+        "gain": 0.55,
+        "scene": "music"
     },
     {
         "id": "9",
@@ -133,7 +142,8 @@
         "category": "Doğa",
         "icon": "https://img.icons8.com/color/96/wind.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/winter_wind.mp3",
-        "gain": 0.37
+        "gain": 0.37,
+        "scene": "wind"
     },
     {
         "id": "10",
@@ -146,7 +156,8 @@
         },
         "category": "Doğa",
         "icon": "https://img.icons8.com/color/96/rain.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/gentle_rain.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/gentle_rain.mp3",
+        "scene": "rain"
     },
     {
         "id": "11",
@@ -160,7 +171,8 @@
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/music-record.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/lullaby_3.mp3",
-        "gain": 0.47
+        "gain": 0.47,
+        "scene": "music"
     },
     {
         "id": "12",
@@ -173,7 +185,8 @@
         },
         "category": "Doğa",
         "icon": "https://img.icons8.com/color/96/sea-waves.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/sea_waves.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/sea_waves.mp3",
+        "scene": "sea"
     },
     {
         "id": "13",
@@ -186,7 +199,8 @@
         },
         "category": "Ev",
         "icon": "https://img.icons8.com/color/96/fan.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/kitchen_fan.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/kitchen_fan.mp3",
+        "scene": "home"
     },
     {
         "id": "14",
@@ -199,7 +213,8 @@
         },
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/mother.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/mother_singing.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/mother_singing.mp3",
+        "scene": "music"
     },
     {
         "id": "15",
@@ -212,7 +227,8 @@
         },
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/music-record.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/embalar_lullaby.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/embalar_lullaby.mp3",
+        "scene": "music"
     },
     {
         "id": "16",
@@ -226,7 +242,8 @@
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/galaxy.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/cosmic_serenity.mp3",
-        "gain": 0.68
+        "gain": 0.68,
+        "scene": "music"
     },
     {
         "id": "17",
@@ -239,7 +256,8 @@
         },
         "category": "Doğa",
         "icon": "https://img.icons8.com/color/96/cricket.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/night_crickets.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/night_crickets.mp3",
+        "scene": "night"
     },
     {
         "id": "18",
@@ -252,7 +270,8 @@
         },
         "category": "Doğa",
         "icon": "https://img.icons8.com/color/96/fire-element.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/fireplace.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/fireplace.mp3",
+        "scene": "home"
     },
     {
         "id": "21",
@@ -279,7 +298,8 @@
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/rain.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/calming_rain_2.mp3",
-        "gain": 0.49
+        "gain": 0.49,
+        "scene": "rain"
     },
     {
         "id": "23",
@@ -292,7 +312,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/water.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/water_touch.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/water_touch.mp3",
+        "scene": "sea"
     },
     {
         "id": "24",
@@ -305,7 +326,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/cave.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/cave_water_drip.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/cave_water_drip.mp3",
+        "scene": "sea"
     },
     {
         "id": "25",
@@ -319,7 +341,8 @@
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/bubble.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/water_bubbles.mp3",
-        "gain": 0.54
+        "gain": 0.54,
+        "scene": "sea"
     },
     {
         "id": "26",
@@ -400,7 +423,8 @@
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/water.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/sleep_water_nature.mp3",
-        "gain": 0.33
+        "gain": 0.33,
+        "scene": "sea"
     },
     {
         "id": "32",
@@ -414,7 +438,8 @@
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/water.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/sleep_water.mp3",
-        "gain": 0.33
+        "gain": 0.33,
+        "scene": "sea"
     },
     {
         "id": "34",
@@ -428,7 +453,8 @@
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/sleeping-baby.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/hush_little_baby.mp3",
-        "gain": 0.36
+        "gain": 0.36,
+        "scene": "music"
     },
     {
         "id": "35",
@@ -442,7 +468,8 @@
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/star.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/twinkle_star.mp3",
-        "gain": 0.38
+        "gain": 0.38,
+        "scene": "music"
     },
     {
         "id": "36",
@@ -456,7 +483,8 @@
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/brain.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/binaural_soar.mp3",
-        "gain": 0.24
+        "gain": 0.24,
+        "scene": "freq"
     },
     {
         "id": "37",
@@ -470,7 +498,8 @@
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/brain.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/binaural_drifting.mp3",
-        "gain": 0.26
+        "gain": 0.26,
+        "scene": "freq"
     },
     {
         "id": "38",
@@ -484,35 +513,9 @@
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/galaxy.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_deep_space.mp3",
-        "gain": 0.22
-    },
-    {
-        "id": "39",
-        "name": "Theta 542 Hz",
-        "names": {
-            "tr": "Teta 542 Hz",
-            "de": "Theta 542 Hz",
-            "es": "Theta 542 Hz",
-            "fr": "Thêta 542 Hz"
-        },
-        "category": "Frequency",
-        "icon": "https://img.icons8.com/color/96/sine.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_542hz.mp3",
-        "gain": 0.64
-    },
-    {
-        "id": "40",
-        "name": "Theta 448 Hz",
-        "names": {
-            "tr": "Teta 448 Hz",
-            "de": "Theta 448 Hz",
-            "es": "Theta 448 Hz",
-            "fr": "Thêta 448 Hz"
-        },
-        "category": "Frequency",
-        "icon": "https://img.icons8.com/color/96/sine.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_448hz.mp3",
-        "gain": 0.51
+        "gain": 0.22,
+        "scene": "freq",
+        "band": "theta"
     },
     {
         "id": "41",
@@ -526,7 +529,10 @@
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/brain.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/beta_20hz.mp3",
-        "gain": 0.66
+        "gain": 0.66,
+        "scene": "freq",
+        "hz": 20,
+        "band": "beta"
     },
     {
         "id": "42",
@@ -540,7 +546,11 @@
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/sea-waves.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/alpha_12hz_ocean.mp3",
-        "gain": 0.63
+        "gain": 0.63,
+        "scene": "freq",
+        "hz": 12,
+        "band": "alpha",
+        "binaural": true
     },
     {
         "id": "43",
@@ -554,7 +564,8 @@
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/meditation-guru.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/spiritual_frequency.mp3",
-        "gain": 0.63
+        "gain": 0.63,
+        "scene": "freq"
     },
     {
         "id": "44",
@@ -568,7 +579,11 @@
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/meditation-guru.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/meditation_11hz.mp3",
-        "gain": 0.26
+        "gain": 0.26,
+        "scene": "freq",
+        "hz": 11,
+        "band": "alpha",
+        "binaural": true
     },
     {
         "id": "45",
@@ -581,7 +596,8 @@
         },
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/heart-with-pulse.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/heartbeat.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/heartbeat.mp3",
+        "scene": "pulse"
     },
     {
         "id": "46",
@@ -594,7 +610,8 @@
         },
         "category": "Animal",
         "icon": "https://img.icons8.com/color/96/cat.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/cat_purring.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/cat_purring.mp3",
+        "scene": "pulse"
     },
     {
         "id": "47",
@@ -607,7 +624,8 @@
         },
         "category": "Home",
         "icon": "https://img.icons8.com/color/96/washing-machine.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/washing_machine.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/washing_machine.mp3",
+        "scene": "home"
     },
     {
         "id": "48",
@@ -621,7 +639,8 @@
         "category": "Home",
         "icon": "https://img.icons8.com/color/96/vacuum-cleaner.png",
         "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/vacuum_cleaner.mp3",
-        "gain": 0.44
+        "gain": 0.44,
+        "scene": "home"
     },
     {
         "id": "52",
@@ -634,7 +653,8 @@
         },
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/pregnant.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/womb_heartbeat.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/womb_heartbeat.ogg",
+        "scene": "pulse"
     },
     {
         "id": "53",
@@ -647,7 +667,8 @@
         },
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/musical-notes.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/brahms_lullaby.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/brahms_lullaby.ogg",
+        "scene": "music"
     },
     {
         "id": "54",
@@ -660,7 +681,8 @@
         },
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/moon-symbol.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/au_clair_de_la_lune.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/au_clair_de_la_lune.ogg",
+        "scene": "music"
     },
     {
         "id": "55",
@@ -673,7 +695,8 @@
         },
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/bell.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/frere_jacques.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/frere_jacques.ogg",
+        "scene": "music"
     },
     {
         "id": "56",
@@ -686,7 +709,8 @@
         },
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/harp.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/greensleeves.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/greensleeves.ogg",
+        "scene": "music"
     },
     {
         "id": "57",
@@ -699,7 +723,8 @@
         },
         "category": "Home",
         "icon": "https://img.icons8.com/color/96/fan.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/soft_fan.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/soft_fan.ogg",
+        "scene": "home"
     },
     {
         "id": "58",
@@ -712,7 +737,8 @@
         },
         "category": "Home",
         "icon": "https://img.icons8.com/color/96/washing-machine.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/clothes_dryer.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/clothes_dryer.ogg",
+        "scene": "home"
     },
     {
         "id": "59",
@@ -725,7 +751,8 @@
         },
         "category": "Machine",
         "icon": "https://img.icons8.com/color/96/airplane-mode-on.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/airplane_cabin.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/airplane_cabin.ogg",
+        "scene": "home"
     },
     {
         "id": "60",
@@ -738,7 +765,8 @@
         },
         "category": "Machine",
         "icon": "https://img.icons8.com/color/96/car.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/night_car_ride.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/night_car_ride.ogg",
+        "scene": "home"
     },
     {
         "id": "61",
@@ -751,7 +779,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/beach.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/slow_ocean.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/slow_ocean.ogg",
+        "scene": "sea"
     },
     {
         "id": "62",
@@ -764,7 +793,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/creek.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/forest_stream.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/forest_stream.ogg",
+        "scene": "sea"
     },
     {
         "id": "63",
@@ -777,7 +807,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/waterfall.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/small_waterfall.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/small_waterfall.ogg",
+        "scene": "sea"
     },
     {
         "id": "64",
@@ -790,7 +821,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/rain.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/light_rain.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/light_rain.ogg",
+        "scene": "rain"
     },
     {
         "id": "65",
@@ -803,7 +835,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/cottage.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/rain_on_tin_roof.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/rain_on_tin_roof.ogg",
+        "scene": "rain"
     },
     {
         "id": "66",
@@ -816,7 +849,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/storm.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/distant_thunder.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/distant_thunder.ogg",
+        "scene": "rain"
     },
     {
         "id": "67",
@@ -829,7 +863,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/grasshopper.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/night_meadow.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/night_meadow.ogg",
+        "scene": "night"
     },
     {
         "id": "68",
@@ -842,7 +877,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/frog.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/frog_pond.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/frog_pond.ogg",
+        "scene": "night"
     },
     {
         "id": "69",
@@ -855,7 +891,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/coniferous-tree.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/wind_in_pines.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/wind_in_pines.ogg",
+        "scene": "wind"
     },
     {
         "id": "70",
@@ -868,6 +905,503 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/sea-waves.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/small_waves.ogg"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/small_waves.ogg",
+        "scene": "sea"
+    },
+    {
+        "id": "71",
+        "name": "Sleepy Piano",
+        "names": {
+            "tr": "Uykulu Piyano",
+            "de": "Schläfriges Klavier",
+            "es": "Piano somnoliento",
+            "fr": "Piano endormi"
+        },
+        "category": "Music",
+        "icon": "https://img.icons8.com/color/96/piano.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/sleepy_piano.ogg",
+        "scene": "music"
+    },
+    {
+        "id": "72",
+        "name": "Piano in the Rain",
+        "names": {
+            "tr": "Yağmurda Piyano",
+            "de": "Klavier im Regen",
+            "es": "Piano bajo la lluvia",
+            "fr": "Piano sous la pluie"
+        },
+        "category": "Music",
+        "icon": "https://img.icons8.com/color/96/partly-cloudy-rain.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/piano_in_the_rain.ogg",
+        "scene": "music"
+    },
+    {
+        "id": "73",
+        "name": "Moonlit Harp",
+        "names": {
+            "tr": "Ay Işığında Arp",
+            "de": "Harfe im Mondlicht",
+            "es": "Arpa a la luz de la luna",
+            "fr": "Harpe au clair de lune"
+        },
+        "category": "Music",
+        "icon": "https://img.icons8.com/color/96/harp.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/moonlit_harp.ogg",
+        "scene": "music"
+    },
+    {
+        "id": "74",
+        "name": "Starry Kalimba",
+        "names": {
+            "tr": "Yıldızlı Kalimba",
+            "de": "Sternen-Kalimba",
+            "es": "Kalimba estrellada",
+            "fr": "Kalimba étoilée"
+        },
+        "category": "Music",
+        "icon": "https://img.icons8.com/color/96/star.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/starry_kalimba.ogg",
+        "scene": "music"
+    },
+    {
+        "id": "75",
+        "name": "Dream Bells",
+        "names": {
+            "tr": "Rüya Çanları",
+            "de": "Traumglocken",
+            "es": "Campanas de ensueño",
+            "fr": "Cloches de rêve"
+        },
+        "category": "Music",
+        "icon": "https://img.icons8.com/color/96/bell.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/dream_bells.ogg",
+        "scene": "music"
+    },
+    {
+        "id": "76",
+        "name": "Gymnopedie",
+        "names": {
+            "tr": "Gymnopédie",
+            "de": "Gymnopédie",
+            "es": "Gymnopédie",
+            "fr": "Gymnopédie"
+        },
+        "category": "Music",
+        "icon": "https://img.icons8.com/color/96/musical-notes.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/gymnopedie.ogg",
+        "scene": "music"
+    },
+    {
+        "id": "77",
+        "name": "Canon Music Box",
+        "names": {
+            "tr": "Müzik Kutusu Kanon",
+            "de": "Kanon-Spieluhr",
+            "es": "Canon en caja de música",
+            "fr": "Canon en boîte à musique"
+        },
+        "category": "Music",
+        "icon": "https://img.icons8.com/color/96/music.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/canon_music_box.ogg",
+        "scene": "music"
+    },
+    {
+        "id": "78",
+        "name": "Wind Chimes",
+        "names": {
+            "tr": "Rüzgar Çanları",
+            "de": "Windspiel",
+            "es": "Campanas de viento",
+            "fr": "Carillon à vent"
+        },
+        "category": "Music",
+        "icon": "https://img.icons8.com/color/96/leaf.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/wind_chimes.ogg",
+        "scene": "wind"
+    },
+    {
+        "id": "79",
+        "name": "Delta 2 Hz Brown Noise",
+        "names": {
+            "tr": "Delta 2 Hz Kahverengi Gürültü",
+            "de": "Delta 2 Hz Braunes Rauschen",
+            "es": "Delta 2 Hz ruido marrón",
+            "fr": "Delta 2 Hz bruit brun"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/sleeping.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/delta_2hz_brown_noise.ogg",
+        "scene": "freq",
+        "hz": 2,
+        "band": "delta",
+        "binaural": true
+    },
+    {
+        "id": "80",
+        "name": "Delta 3 Hz Rain",
+        "names": {
+            "tr": "Delta 3 Hz Yağmur",
+            "de": "Delta 3 Hz Regen",
+            "es": "Delta 3 Hz lluvia",
+            "fr": "Delta 3 Hz pluie"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/rainy-weather.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/delta_3hz_rain.ogg",
+        "scene": "rain",
+        "hz": 3,
+        "band": "delta",
+        "binaural": true
+    },
+    {
+        "id": "81",
+        "name": "Binaural 4 Hz Warm Tones",
+        "names": {
+            "tr": "Binaural 4 Hz Sıcak Tonlar",
+            "de": "Binaural 4 Hz warme Töne",
+            "es": "Binaural 4 Hz tonos cálidos",
+            "fr": "Binaural 4 Hz sons chauds"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/headphones.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/binaural_4hz_warm.ogg",
+        "scene": "freq",
+        "hz": 4,
+        "band": "theta",
+        "binaural": true
+    },
+    {
+        "id": "82",
+        "name": "Theta 5 Hz Stream",
+        "names": {
+            "tr": "Teta 5 Hz Dere",
+            "de": "Theta 5 Hz Bach",
+            "es": "Theta 5 Hz arroyo",
+            "fr": "Thêta 5 Hz ruisseau"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/creek.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_5hz_stream.ogg",
+        "scene": "freq",
+        "hz": 5,
+        "band": "theta",
+        "binaural": true
+    },
+    {
+        "id": "83",
+        "name": "Theta 6 Hz Ocean",
+        "names": {
+            "tr": "Teta 6 Hz Okyanus",
+            "de": "Theta 6 Hz Ozean",
+            "es": "Theta 6 Hz océano",
+            "fr": "Thêta 6 Hz océan"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/sea-waves.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_6hz_ocean.ogg",
+        "scene": "sea",
+        "hz": 6,
+        "band": "theta",
+        "binaural": true
+    },
+    {
+        "id": "84",
+        "name": "7.83 Hz Night Meadow",
+        "names": {
+            "tr": "7.83 Hz Gece Çayırı",
+            "de": "7,83 Hz Nächtliche Wiese",
+            "es": "7,83 Hz pradera nocturna",
+            "fr": "7,83 Hz prairie la nuit"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/earth-planet.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/earth_783hz_night.ogg",
+        "scene": "night",
+        "hz": 7.83,
+        "band": "theta",
+        "binaural": true
+    },
+    {
+        "id": "85",
+        "name": "Alpha 8 Hz Soft Pad",
+        "names": {
+            "tr": "Alfa 8 Hz Yumuşak Ezgi",
+            "de": "Alpha 8 Hz sanfte Klänge",
+            "es": "Alfa 8 Hz ambiente suave",
+            "fr": "Alpha 8 Hz nappe douce"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/lotus.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/alpha_8hz_soft_pad.ogg",
+        "scene": "freq",
+        "hz": 8,
+        "band": "alpha",
+        "binaural": true
+    },
+    {
+        "id": "86",
+        "name": "Alpha 10 Hz Pink Noise",
+        "names": {
+            "tr": "Alfa 10 Hz Pembe Gürültü",
+            "de": "Alpha 10 Hz Rosa Rauschen",
+            "es": "Alfa 10 Hz ruido rosa",
+            "fr": "Alpha 10 Hz bruit rose"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/audio-wave.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/alpha_10hz_pink_noise.ogg",
+        "scene": "noise",
+        "hz": 10,
+        "band": "alpha",
+        "binaural": true
+    },
+    {
+        "id": "87",
+        "name": "174 Hz Warm Tone",
+        "names": {
+            "tr": "174 Hz Sıcak Ton",
+            "de": "174 Hz warmer Ton",
+            "es": "174 Hz tono cálido",
+            "fr": "174 Hz son chaud"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/sine.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/tone_174hz.ogg",
+        "scene": "freq",
+        "hz": 174
+    },
+    {
+        "id": "88",
+        "name": "432 Hz Piano",
+        "names": {
+            "tr": "432 Hz Piyano",
+            "de": "432 Hz Klavier",
+            "es": "432 Hz piano",
+            "fr": "432 Hz piano"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/piano.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/music_432hz.ogg",
+        "scene": "music",
+        "hz": 432
+    },
+    {
+        "id": "89",
+        "name": "432 Hz Small Waves",
+        "names": {
+            "tr": "432 Hz Küçük Dalgalar",
+            "de": "432 Hz kleine Wellen",
+            "es": "432 Hz olas pequeñas",
+            "fr": "432 Hz petites vagues"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/beach.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/waves_432hz.ogg",
+        "scene": "sea",
+        "hz": 432
+    },
+    {
+        "id": "90",
+        "name": "528 Hz Soft Pad",
+        "names": {
+            "tr": "528 Hz Yumuşak Ezgi",
+            "de": "528 Hz sanfte Klänge",
+            "es": "528 Hz ambiente suave",
+            "fr": "528 Hz nappe douce"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/galaxy.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/pad_528hz.ogg",
+        "scene": "freq",
+        "hz": 528
+    },
+    {
+        "id": "91",
+        "name": "Green Noise",
+        "names": {
+            "tr": "Yeşil Gürültü",
+            "de": "Grünes Rauschen",
+            "es": "Ruido verde",
+            "fr": "Bruit vert"
+        },
+        "category": "Noise",
+        "icon": "https://img.icons8.com/color/96/audio-wave.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/green_noise.ogg",
+        "scene": "noise"
+    },
+    {
+        "id": "92",
+        "name": "Soft Shush",
+        "names": {
+            "tr": "Yumuşak Şşş",
+            "de": "Sanftes Schhh",
+            "es": "Shhh suave",
+            "fr": "Chut doux"
+        },
+        "category": "Sleep",
+        "icon": "https://img.icons8.com/color/96/lips.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/soft_shush.ogg",
+        "scene": "pulse"
+    },
+    {
+        "id": "93",
+        "name": "Slow Heartbeat",
+        "names": {
+            "tr": "Yavaş Kalp Atışı",
+            "de": "Langsamer Herzschlag",
+            "es": "Latido lento",
+            "fr": "Battement de cœur lent"
+        },
+        "category": "Sleep",
+        "icon": "https://img.icons8.com/color/96/heart-with-pulse.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/slow_heartbeat.ogg",
+        "scene": "pulse"
+    },
+    {
+        "id": "94",
+        "name": "Heartbeat in the Rain",
+        "names": {
+            "tr": "Yağmurda Kalp Atışı",
+            "de": "Herzschlag im Regen",
+            "es": "Latido bajo la lluvia",
+            "fr": "Cœur sous la pluie"
+        },
+        "category": "Sleep",
+        "icon": "https://img.icons8.com/color/96/medical-heart.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/heartbeat_rain.ogg",
+        "scene": "pulse"
+    },
+    {
+        "id": "95",
+        "name": "Night Train",
+        "names": {
+            "tr": "Gece Treni",
+            "de": "Nachtzug",
+            "es": "Tren nocturno",
+            "fr": "Train de nuit"
+        },
+        "category": "Machine",
+        "icon": "https://img.icons8.com/color/96/train.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/night_train.ogg",
+        "scene": "home"
+    },
+    {
+        "id": "96",
+        "name": "Soft Clock",
+        "names": {
+            "tr": "Yumuşak Saat Tik Takı",
+            "de": "Leise Uhr",
+            "es": "Reloj suave",
+            "fr": "Horloge douce"
+        },
+        "category": "Home",
+        "icon": "https://img.icons8.com/color/96/clock.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/soft_clock.ogg",
+        "scene": "home"
+    },
+    {
+        "id": "97",
+        "name": "Aquarium",
+        "names": {
+            "tr": "Akvaryum",
+            "de": "Aquarium",
+            "es": "Acuario",
+            "fr": "Aquarium"
+        },
+        "category": "Home",
+        "icon": "https://img.icons8.com/color/96/aquarium.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/aquarium.ogg",
+        "scene": "home"
+    },
+    {
+        "id": "98",
+        "name": "Forest Rain",
+        "names": {
+            "tr": "Ormanda Yağmur",
+            "de": "Waldregen",
+            "es": "Lluvia en el bosque",
+            "fr": "Pluie en forêt"
+        },
+        "category": "Nature",
+        "icon": "https://img.icons8.com/color/96/forest.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/forest_rain.ogg",
+        "scene": "rain"
+    },
+    {
+        "id": "99",
+        "name": "Quiet Brook",
+        "names": {
+            "tr": "Sessiz Dere",
+            "de": "Stiller Bach",
+            "es": "Arroyo tranquilo",
+            "fr": "Ruisseau tranquille"
+        },
+        "category": "Nature",
+        "icon": "https://img.icons8.com/color/96/water.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/quiet_brook.ogg",
+        "scene": "sea"
+    },
+    {
+        "id": "100",
+        "name": "Rain on Window",
+        "names": {
+            "tr": "Pencerede Yağmur",
+            "de": "Regen am Fenster",
+            "es": "Lluvia en la ventana",
+            "fr": "Pluie sur la fenêtre"
+        },
+        "category": "Nature",
+        "icon": "https://img.icons8.com/color/96/rainy-weather.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/rain_on_window.ogg",
+        "scene": "rain"
+    },
+    {
+        "id": "101",
+        "name": "Rocky Beach",
+        "names": {
+            "tr": "Kayalık Sahil",
+            "de": "Felsiger Strand",
+            "es": "Playa rocosa",
+            "fr": "Plage rocheuse"
+        },
+        "category": "Nature",
+        "icon": "https://img.icons8.com/color/96/sea-waves.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/rocky_beach.ogg",
+        "scene": "sea"
+    },
+    {
+        "id": "39",
+        "name": "Theta 542 Hz",
+        "names": {
+            "tr": "Teta 542 Hz",
+            "de": "Theta 542 Hz",
+            "es": "Theta 542 Hz",
+            "fr": "Thêta 542 Hz"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/sine.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_542hz.mp3",
+        "gain": 0.64,
+        "scene": "freq",
+        "hz": 542,
+        "band": "theta"
+    },
+    {
+        "id": "40",
+        "name": "Theta 448 Hz",
+        "names": {
+            "tr": "Teta 448 Hz",
+            "de": "Theta 448 Hz",
+            "es": "Theta 448 Hz",
+            "fr": "Thêta 448 Hz"
+        },
+        "category": "Frequency",
+        "icon": "https://img.icons8.com/color/96/sine.png",
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_448hz.mp3",
+        "gain": 0.51,
+        "scene": "freq",
+        "hz": 448,
+        "band": "theta"
     }
 ]

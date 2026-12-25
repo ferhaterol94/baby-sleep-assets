@@ -47,3 +47,20 @@ Synthesised with a script, no recordings used. The four melodies are old public 
 `gain` in sounds.json (0 to 1, default 1) brings louder files down to about -23 LUFS in app versions that read it.
 
 Re-exported louder on 2026-12-25, originals in commit 0fdf299: morning_birds_1 (also cut to 4:22-17:42, because the original ended with a very loud burst), morning_birds_4, cat_purring, shushing, water_touch, mother_singing, washing_machine.
+
+## Added on 2026-12-26 (ids 71-101)
+
+Field recordings, same source, license and changes as above:
+
+| id | File | Recordist | Original |
+|---|---|---|---|
+| 98 | forest_rain.ogg | RorySmith | [Howwell wood, Hemsworth, UK - Rain in forest](https://archive.org/details/aporee_25787_29851) |
+| 99 | quiet_brook.ogg | rubicana@gma... | [Punnetts Town, UK - Flitterbrook Stream, East Sussex](https://archive.org/details/aporee_34458_39617) |
+| 100 | rain_on_window.ogg | theo.albaric | [10 Rue Danton, 83000 Toulon, France - Toulon - Rain on window](https://archive.org/details/aporee_60048_68965) |
+| 101 | rocky_beach.ogg | jochumsen@yah... | [Niaqornat, Grønland - Waves of the eastern beach](https://archive.org/details/aporee_20198_23510) |
+
+All other files were synthesised with a script. Some have a recording from the first table as background: 72 and 80 use the one of light_rain, 82 forest_stream, 84 night_meadow, 89 small_waves, 94 rain_on_tin_roof.
+
+Melodies: 76 is Gymnopédie no. 1 by Erik Satie (died 1925), 77 is the Canon in D by Johann Pachelbel, both public domain. 71-75 and 88 are original.
+
+79-86 carry two tones whose left and right channels differ by the stated Hz (binaural on headphones), and most also pulse slowly at that rate so it can be heard from a speaker. 87, 89 and 90 are built from exact ratios of the stated Hz, and 88 is tuned to A = 432 Hz.
