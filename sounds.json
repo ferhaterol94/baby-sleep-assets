@@ -49,7 +49,8 @@
         },
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/pregnant.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/womb_healing.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/womb_healing.mp3",
+        "gain": 0.43
     },
     {
         "id": "4",
@@ -62,7 +63,8 @@
         },
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/night.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/ethereal_ambient.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/ethereal_ambient.mp3",
+        "gain": 0.39
     },
     {
         "id": "5",
@@ -75,7 +77,8 @@
         },
         "category": "Ev",
         "icon": "https://img.icons8.com/color/96/hair-dryer.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/hair_dryer.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/hair_dryer.mp3",
+        "gain": 0.82
     },
     {
         "id": "6",
@@ -88,7 +91,8 @@
         },
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/music-record.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/lullaby_1.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/lullaby_1.mp3",
+        "gain": 0.31
     },
     {
         "id": "7",
@@ -114,7 +118,8 @@
         },
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/music-record.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/lullaby_2.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/lullaby_2.mp3",
+        "gain": 0.55
     },
     {
         "id": "9",
@@ -127,7 +132,8 @@
         },
         "category": "Doğa",
         "icon": "https://img.icons8.com/color/96/wind.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/winter_wind.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/winter_wind.mp3",
+        "gain": 0.37
     },
     {
         "id": "10",
@@ -153,7 +159,8 @@
         },
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/music-record.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/lullaby_3.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/lullaby_3.mp3",
+        "gain": 0.47
     },
     {
         "id": "12",
@@ -218,7 +225,8 @@
         },
         "category": "Uyku",
         "icon": "https://img.icons8.com/color/96/galaxy.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/cosmic_serenity.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/cosmic_serenity.mp3",
+        "gain": 0.68
     },
     {
         "id": "17",
@@ -270,7 +278,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/rain.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/calming_rain_2.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/calming_rain_2.mp3",
+        "gain": 0.49
     },
     {
         "id": "23",
@@ -309,7 +318,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/bubble.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/water_bubbles.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/water_bubbles.mp3",
+        "gain": 0.54
     },
     {
         "id": "26",
@@ -348,7 +358,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/bird.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/morning_birds_3.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/morning_birds_3.mp3",
+        "gain": 0.68
     },
     {
         "id": "29",
@@ -374,7 +385,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/forest.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/forest_ambience.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/forest_ambience.mp3",
+        "gain": 0.5
     },
     {
         "id": "31",
@@ -387,7 +399,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/water.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/sleep_water_nature.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/sleep_water_nature.mp3",
+        "gain": 0.33
     },
     {
         "id": "32",
@@ -400,7 +413,8 @@
         },
         "category": "Nature",
         "icon": "https://img.icons8.com/color/96/water.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/sleep_water.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/sleep_water.mp3",
+        "gain": 0.33
     },
     {
         "id": "34",
@@ -413,7 +427,8 @@
         },
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/sleeping-baby.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/hush_little_baby.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/hush_little_baby.mp3",
+        "gain": 0.36
     },
     {
         "id": "35",
@@ -426,7 +441,8 @@
         },
         "category": "Sleep",
         "icon": "https://img.icons8.com/color/96/star.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/twinkle_star.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/twinkle_star.mp3",
+        "gain": 0.38
     },
     {
         "id": "36",
@@ -439,7 +455,8 @@
         },
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/brain.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/binaural_soar.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/binaural_soar.mp3",
+        "gain": 0.24
     },
     {
         "id": "37",
@@ -452,7 +469,8 @@
         },
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/brain.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/binaural_drifting.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/binaural_drifting.mp3",
+        "gain": 0.26
     },
     {
         "id": "38",
@@ -465,7 +483,8 @@
         },
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/galaxy.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_deep_space.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_deep_space.mp3",
+        "gain": 0.22
     },
     {
         "id": "39",
@@ -478,7 +497,8 @@
         },
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/sine.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_542hz.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_542hz.mp3",
+        "gain": 0.64
     },
     {
         "id": "40",
@@ -491,7 +511,8 @@
         },
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/sine.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_448hz.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/theta_448hz.mp3",
+        "gain": 0.51
     },
     {
         "id": "41",
@@ -504,7 +525,8 @@
         },
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/brain.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/beta_20hz.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/beta_20hz.mp3",
+        "gain": 0.66
     },
     {
         "id": "42",
@@ -517,7 +539,8 @@
         },
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/sea-waves.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/alpha_12hz_ocean.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/alpha_12hz_ocean.mp3",
+        "gain": 0.63
     },
     {
         "id": "43",
@@ -530,7 +553,8 @@
         },
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/meditation-guru.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/spiritual_frequency.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/spiritual_frequency.mp3",
+        "gain": 0.63
     },
     {
         "id": "44",
@@ -543,7 +567,8 @@
         },
         "category": "Frequency",
         "icon": "https://img.icons8.com/color/96/meditation-guru.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/meditation_11hz.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/meditation_11hz.mp3",
+        "gain": 0.26
     },
     {
         "id": "45",
@@ -595,7 +620,8 @@
         },
         "category": "Home",
         "icon": "https://img.icons8.com/color/96/vacuum-cleaner.png",
-        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/vacuum_cleaner.mp3"
+        "url": "https://raw.githubusercontent.com/ferhaterol94/baby-sleep-assets/main/vacuum_cleaner.mp3",
+        "gain": 0.44
     },
     {
         "id": "52",

@@ -41,3 +41,9 @@ Synthesised with a script, no recordings used. The four melodies are old public 
 | 59 | airplane_cabin.ogg |
 | 60 | night_car_ride.ogg |
 | 61 | slow_ocean.ogg |
+
+## Loudness of older files
+
+`gain` in sounds.json (0 to 1, default 1) brings louder files down to about -23 LUFS in app versions that read it.
+
+Re-exported louder on 2026-12-25, originals in commit 0fdf299: morning_birds_1 (also cut to 4:22-17:42, because the original ended with a very loud burst), morning_birds_4, cat_purring, shushing, water_touch, mother_singing, washing_machine.
